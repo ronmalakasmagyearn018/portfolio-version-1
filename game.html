@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class = "bdy5">
+<div class = "toptop">
+  <h6>Favorite Games</h6>
+<button onclick="history.back()" class = "back-button">← Go Back</button>
+</div>
+  <div class = "game-container">
+    <div class = "game-grid">
+
+    <!-- Umamusume -->
+    <div class = "game-card">
+      <img src = "images/umamusume.jpeg" alt =" Umamusume" class= "game-image" >
+      <div class = "game-info">
+        <div class = "game-title">Umamusume</div>
+        <div class = "game-description">Uma Musume: Pretty Derby is a Japanese multimedia franchise where horse girls based on real racehorses train to become top athletes and idols, combining sports, music, and heartwarming stories.</div>
+      </div>
+    </div>
+
+    <!-- Mobile Legends -->
+    <div class = "game-card">
+      <img src = "images/mlml.jpg" alt = "Mobile Legends" class= "game-image" >
+      <div class = "game-info">
+        <div class = "game-title">Mobile Legends</div>
+        <div class = "game-description">Mobile Legends is a 5v5 MOBA game where players battle using unique heroes in real-time team matches.</div>
+      </div>
+    </div>
+
+    <!-- Detroit Become Human -->
+    <div class =" game-card">
+      <img src = "images/detroit.jpg" alt = "Detroit Become Human" class= "game-image" >
+      <div class = "game-info">
+        <div class = "game-title">Detroit Become Human</div>
+        <div class = "game-description">Detroit: Become Human is an interactive story game about androids facing choices, freedom, and humanity.</div>
+      </div>
+    </div>
+
+    <!-- The Walking Dead -->
+    <div class = "game-card">
+      <img src = "images/walking-dead.webp" alt = "The Walking Dead" class= "game-image" >
+      <div class = "game-info">
+        <div class = "game-title">The Walking Dead</div>
+        <div class = "game-description">The Walking Dead: Telltale Game is a story-driven game about survival, tough choices, and emotional journeys in a zombie apocalypse.</div>
+      </div>
+    </div>
+
+    <!-- A Way Out -->
+    <div class = "game-card">
+      <img src = "images/way.jpg" alt = "A Way Out" class="game-image" >
+      <div class = "game-info">
+        <div class = "game-title">A Way Out</div>
+        <div class = "game-description">A Way Out is a co-op adventure game about two prisoners working together to escape and survive.</div>
+      </div>
+    </div>
+
+    <!-- League of Legends -->
+    <div class = "game-card">
+      <img src = "images/lol.jpg" alt = "League of Legends" class= "game-image" >
+      <div class = "game-info">
+        <div class = "game-title">League of Legends</div>
+        <div class = "game-description">A fast-paced MOBA with strategic team-based gameplay.</div>
+      </div>
+    </div>
+
+  </div>
+  </div>
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+
+      document.querySelectorAll('a.box-button').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href.startsWith('http')) {
+            e.preventDefault();
+            document.body.classList.remove('fade-in');
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 500);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+
+
+
+</html>

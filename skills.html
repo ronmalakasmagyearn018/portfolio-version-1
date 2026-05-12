@@ -1,0 +1,113 @@
+<html lang="en">
+	<head>
+		<title>Ron's Skills</title>
+		<meta charset = "UTF-8">
+		<meta name="viewport" content="width=dance-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "main.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+
+<body class = "bdy4">
+<div class = "bq">
+  <div class = "backback">
+			<div class = "shape"></div>
+				<div class = "shape"></div>
+					<div class = "shape"></div>
+						<div class = "shape"></div>
+              <div class = "shape"></div>
+</div>
+
+  <section class="skills" id="skills">
+<div class = "toptop">
+<button onclick="history.back()" class = "back-button">← Go Back</button>
+</div>
+
+  <div class="content24">
+    <div class="title"><span>My Skills</span></div>
+    <div class="skills-details">
+<div class = "bg7">
+    
+      <div class="text">
+        <div class="topic">Skills Reflect Our Knowledge</div>
+        <p class = "parag">“Skills show what we have learned and understood.”</p>
+        <div class="experience">
+          <div class="num">3</div>
+          <div class="exp">
+            Years of<br>Experience
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="skill-bars">
+        <div class="skill-bar">
+          <div class="skill-label">HTML</div>
+          <div class="bar-container">
+            <div class="bar-fill" data-percent="70%"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-label">CSS</div>
+          <div class="bar-container">
+            <div class="bar-fill" data-percent="50%"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-label">JAVA</div>
+           <div class="bar-container">
+            <div class="bar-fill" data-percent="20%"></div>
+           </div>
+        </div>  
+
+      <div class="skill-bar">
+        <div class="skill-label">VB.NET</div>
+          <div class="bar-container">
+            <div class="bar-fill" data-percent="80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+  <!--Skills Bar-->
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const bars = document.querySelectorAll('.bar-fill');
+      bars.forEach(bar => {
+        const percent = bar.getAttribute('data-percent');
+        bar.style.width = percent;
+      });
+    });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+
+      document.querySelectorAll('a.box-button').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href.startsWith('http')) {
+            e.preventDefault();
+            document.body.classList.remove('fade-in');
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 500);
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+
+
+
+
+
+</html>

@@ -1,0 +1,134 @@
+<html lang="en">
+	<head>
+		<title>Ron's Portfolio</title>
+		<meta charset = "UTF-8">
+		<meta name="viewport" content="width=dance-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "main.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+
+  <body class = "bdy1">
+
+    <!--Header-->
+		<header>
+			<a href = "#" class = "logo">Ron</a>
+			
+			<nav class = "nav1">
+				<a href = "#" class = "active">Home</a>
+				
+			</nav> 
+		</header>
+    <!--End of header-->
+		
+		
+    <!--Homepage-->
+		<section class = "home">
+		<div class = "backback">
+			<div class = "shape"></div>
+				<div class = "shape"></div>
+					<div class = "shape"></div>
+						<div class = "shape"></div>
+						  <div class = "shape"></div>
+		</div>
+			<div class = "home-image">
+				<img src = "images/Picsart_25-09-30_15-43-45-802.png" alt="Gwapo" class = "my-image-1">
+			</div>
+				
+			<div class = "home-content">
+				<h1>Hi, I'm <i>Ron</i></h1>
+				<h3 class = "typing-text">I'm a <span id = "typing"></span>
+				<span class = "cursor"></span>
+				</h3>
+				<p>	"We are what we repeatedly do. Excellence, then, is not an act, but a habit."</p>
+			<div class = "social-links">
+				<a href = "https://www.facebook.com/ronlouie.magsipoc.1">
+					<i class = "fa-brands fa-facebook">	</i>
+				</a>
+				<a href = "https://www.instagram.com/ronzsk/">
+					<i class = "fa-brands fa-instagram">	</i>
+				</a>
+				<a href = "https://www.tiktok.com/@ronzsx_?_t=ZS-90H9yZqpgVV&_r=1">
+					<i class = "fa-brands fa-tiktok">	</i>
+				</a>
+				
+				
+			</div>
+				<a href = "main2.html" class = "btn">See more.</a>
+			</div>
+		
+		</section>
+
+        <!--Typings Effects-->
+				<script>
+					const phrases = [
+					  "Web Designer",
+					  "IT Technician",
+					  "Programmer",
+					  "Front End Developer",
+					  "Visual Graphic Designer"
+					];
+
+					let index = 0;
+					let charIndex = 0;
+					let isDeleting = false;
+					const typingElement = document.getElementById("typing");
+
+					function type() {
+					  const currentPhrase = phrases[index];
+					  const displayedText = currentPhrase.substring(0, charIndex);
+					  typingElement.textContent = displayedText;
+
+					  if (!isDeleting) {
+						charIndex++;
+						if (charIndex > currentPhrase.length) {
+						  isDeleting = true;
+						  setTimeout(type, 1500); 
+						  return;
+						}
+					  } else {
+						charIndex--;
+						if (charIndex === 0) {
+						  isDeleting = false;
+						  index = (index + 1) % phrases.length;
+						}
+					  }
+
+					  const speed = isDeleting ? 50 : 100;
+					  setTimeout(type, speed);
+					}
+
+					type();
+				</script>
+      
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('fade-in');
+
+            document.querySelectorAll('a.box-button').forEach(link => {
+              link.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (!href.startsWith('http')) {
+                  e.preventDefault();
+                  document.body.classList.remove('fade-in');
+                  document.body.classList.add('fade-out');
+                  setTimeout(() => {
+                    window.location.href = href;
+                  }, 500);
+                }
+              });
+            });
+          });
+        </script>
+
+    <!--Footer-->
+     <footer>
+      <div class = "text">
+        <span> Created by: Ron 
+          2025 All Rights Reserved</span>
+      </div>
+     </footer>
+
+
+
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ron's Section</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bdy2 fade-in">
+  <div class = "bq">
+  <div class = "backback">
+			<div class = "shape"></div>
+				<div class = "shape"></div>
+					<div class = "shape"></div>
+						<div class = "shape"></div>
+              <div class = "shape"></div>
+</div>
+
+  <div class = "b-button2">
+   <div class = "toptop">
+    <h6>SECTIONS</h6>
+   <button onclick="history.back()" class = "back-button2">← Go Back</button>
+   </div>
+  </div>
+
+  <div class = "box-container">
+  <!--About-->
+  <div class="box1">
+    <h2>About Me</h2>
+    <p>Get to know who I am. And my Personality</p>
+    <button onclick="window.location.href='about.html'">View Me</button>
+  </div>
+
+  <!--Skills-->
+  <div class="box1">
+    <h2>Skills</h2>
+    <p>Explore my technical and creative skills.</p>
+    <button onclick="window.location.href='skills.html'">View Skills</button>
+  </div>
+
+  <!--Education-->
+  <div class="box1">
+    <h2>Education</h2>
+    <p>Check out my academic background and certifications.</p>
+    <button onclick="window.location.href='education.html'">View Education</button>
+  </div>
+
+  <!--Hobbies-->
+  <div class="box1">
+    <h2>Hobbies</h2>
+    <p>What I love to do in my free time, and What I want to do.</p>
+    <button onclick="window.location.href='hobbies.html'">View Me</button>
+  </div>
+
+  <!--Contact-->
+  <div class="box1">
+    <h2>Contact</h2>
+    <p>Want to reach out? Here's how you can contact me.</p>
+    <button onclick="window.location.href='contact.html'">Get in Touch</button>
+  </div>
+</div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+
+      document.querySelectorAll('a.box-button').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href.startsWith('http')) {
+            e.preventDefault();
+            document.body.classList.remove('fade-in');
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 500);
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

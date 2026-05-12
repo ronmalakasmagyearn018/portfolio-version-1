@@ -1,0 +1,64 @@
+<html lang="en">
+	<head>
+		<title>Contact Me</title>
+		<meta charset = "UTF-8">
+		<meta name="viewport" content="width=dance-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "main.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+
+<body class = "bdy3">
+<div class = "bq">
+  <div class = "backback">
+			<div class = "shape"></div>
+				<div class = "shape"></div>
+					<div class = "shape"></div>
+						<div class = "shape"></div>
+              <div class = "shape"></div>
+</div>
+  <section class = "contact" id = "contact">
+  
+    <div class = "toptop">
+      <h6>Contact Me</h6>
+     <button onclick="history.back()" class = "back-button">← Go Back</button>
+    </div>
+      <div class = "content23">
+        <div class = "title">
+        </div>
+        <div class = "text">
+          <div class = "topic"> Have Any Projects?<br>
+            <p class = "burat">You can contact me anytime via Gmail at -<a class = "link-gmail">ronlouiemagsipoc210@gmail.com.</a></p>
+            <div class = "button">
+              <button onclick = "location.href='mailto:ronlouiemagsipoc210@gmail.com'">Let's Chat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+     </section>
+    
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+
+      document.querySelectorAll('a.box-button').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href.startsWith('http')) {
+            e.preventDefault();
+            document.body.classList.remove('fade-in');
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 500);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+
+
+
+
+</html>

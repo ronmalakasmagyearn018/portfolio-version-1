@@ -1,0 +1,86 @@
+<html lang="en">
+	<head>
+		<title>About Ron</title>
+		<meta charset = "UTF-8">
+		<meta name="viewport" content="width=dance-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "main.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+
+<body class = "bdy3">
+<div class = "bq">
+  <div class = "backback">
+			<div class = "shape"></div>
+				<div class = "shape"></div>
+					<div class = "shape"></div>
+						<div class = "shape"></div>
+              <div class = "shape"></div>
+</div>
+  <section class = "about" id = "about">
+  <div class = "toptop">
+    <button onclick="history.back()" class = "back-button">← Go Back</button>
+  </div>
+      <div class = "content25" style = "padding-top: 60px;">
+        <div class = "title"><span>About Myself</span> 
+        </div>
+    <div class = "bg3">
+        <div class = "about-details">
+        <div class = "left">
+        <div class = "my-image-2">
+          <img src = "images\6426d48f-3b6d-42db-af83-d48d30314aee.jpg" alt = "Pogi" class = "class-image">
+        </div>
+        </div>
+        <div class = "right">
+          <div class = "topic">
+            Who Am I?
+          </div>
+          <p>
+            Hi, I’m Ron Louie Magsipoc, an IT student passionate about technology and problem-solving. I’m eager to learn and grow in the field of information technology.
+          </p>
+          <div class = "topic">
+            Personal Details.
+          </div>
+        <ol class = "ol1">
+          <li class = "li1"> Name:<p class = "pr">Ron Louie A. Magsipoc</p></li>
+          <li class = "li1"> Age:<p class = "pr">20</p></li>
+          <li class = "li1"> Address:<p class = "pr">38 Linaluz St. San Carlos Binangonan Rizal</p></li>
+          <li class = "li1"> Gmail:<p class = "pr">ronlouiemagsipoc210@gmail.com</p></li>
+        <ol>
+          <div class = "topic" >
+            My personality.
+          </div>
+          <p>
+            I’m someone who loves playing online and story-driven games. I enjoy challenges, teamwork, and getting lost in great stories. I’m curious, creative, and always up for learning new things.
+          </p>
+        </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+
+      document.querySelectorAll('a.box-button').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href.startsWith('http')) {
+            e.preventDefault();
+            document.body.classList.remove('fade-in');
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 500);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+
+
+
+
+</html>

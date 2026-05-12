@@ -1,0 +1,150 @@
+<html lang="en">
+	<head>
+		<title>Ron's Education</title>
+		<meta charset = "UTF-8">
+		<meta name="viewport" content="width=dance-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "main.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+
+<body class = "bdy3">
+<div class = "bq">
+  <div class = "backback">
+			<div class = "shape"></div>
+				<div class = "shape"></div>
+					<div class = "shape"></div>
+						<div class = "shape"></div>
+              <div class = "shape"></div>
+</div>
+</div>
+  <section class = "education" id = "education">
+  <div class = "toptop">
+    <button onclick="history.back()" class = "back-button">← Go Back</button>
+  </div>
+
+        <div class = "title"><span>Education</span></div>
+    
+    <div class="timeline">
+
+      <!-- College -->
+      <div class="container right">
+        <div class="content">
+          <div class="content-image">
+            <img src="images/east-logo.png" alt="School Logo">
+          </div>
+          <div class="text">
+            <div class="tag">
+              <h2>College</h2>
+            </div>
+            <div class="decs">
+              <p><b>East System College of Rizal.</b></p>
+              <p>Bachelor of Science in Information Technology.</p>
+              <p><b>2023-(Present)</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Senior High -->
+      <div class="container left">
+        <div class="content">
+          <div class="content-image">
+            <img src="images/angono-national.png" alt="School Logo">
+          </div>
+          <div class="text">
+            <div class="tag">
+              <h2>Senior High School</h2>
+            </div>
+            <div class="decs">
+              <p><b>Angono National High School.</b></p>
+              <p>Completed <b>STEM Strand.</b></p>
+              <p><b>2021-2023</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Junior High -->
+      <div class="container right">
+        <div class="content">
+          <div class="content-image">
+            <img src="images/don-jose-hs.png" alt="School Logo">
+          </div>
+          <div class="text">
+            <div class="tag">
+              <h2>Junior High School</h2>
+            </div>
+            <div class="decs">
+              <p><b>Don Jose Ynares Sr. Memorial National High School.</b></p>
+              <p>Specialized in DRAFTING curriculum.</p>
+              <p><b>2017-2021</b><p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Elementary -->
+      <div class="container left">
+        <div class="content">
+          <div class="content-image">
+            <img src="images/don-jose-elem.png" alt="School Logo">
+          </div>
+          <div class="text">
+            <div class="tag">
+              <h2>Elementary</h2>
+            </div>
+            <div class="decs">
+              <p><b>Don Jose Ynares Sr. Memorial Elementary School.</p>
+              <p>2011-2017</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preschool -->
+      <div class="container right">
+        <div class="content">
+          <div class="content-image">
+            <img src="images/don-jose-elem.png" alt="School Logo">
+          </div>
+          <div class="text">
+            <div class="tag">
+              <h2>Preschool</h2>
+            </div>
+            <div class="decs">
+              <p><b>Don Jose Ynares Sr. Memorial Elementary School.</p>
+              <p>2010-2011</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ </section>
+      
+    
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+
+      document.querySelectorAll('a.box-button').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href.startsWith('http')) {
+            e.preventDefault();
+            document.body.classList.remove('fade-in');
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 500);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+
+
+
+
+</html>
